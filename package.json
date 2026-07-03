@@ -12,15 +12,9 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.47.0",
-    "@types/react-window": "^1.8.8",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.468.0",
     "next": "^15.1.11",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "react-window": "^2.2.7",
-    "tailwind-merge": "^2.6.0"
+    "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
